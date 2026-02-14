@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(copy \"C:\\\\Users\\\\morri\\\\Local Sites\\\\nysportscene\\\\app\\\\public\\\\wp-content\\\\themes\\\\nysportsscene-child\\\\templates\\\\front-page.php\" \"G:\\\\Sportscene\\\\nysportsscene-child\\\\templates\\\\front-page.php\")",
+      "Bash(cmd /c copy \"C:\\\\Users\\\\morri\\\\Local Sites\\\\nysportscene\\\\app\\\\public\\\\wp-content\\\\themes\\\\nysportsscene-child\\\\assets\\\\css\\\\nysportsscene.css\" \"G:\\\\Sportscene\\\\nysportsscene-child\\\\assets\\\\css\\\\nysportsscene.css\")",
+      "Bash(cmd /c dir \"G:\\\\Sportscene\\\\nysportsscene-child\\\\templates\\\\front-page.php\")",
+      "Bash(cmd /c dir \"G:\\\\Sportscene\\\\nysportsscene-child\\\\assets\\\\css\\\\nysportsscene.css\")",
+      "Bash(cmd /c \"if exist \"G:Sportscenenysportsscene-childtemplatesfront-page.php\" \\(echo front-page.php exists\\) else \\(echo front-page.php NOT found\\)\")",
+      "Bash(powershell -Command:*)",
+      "Bash(dir \"C:\\\\Users\\\\morri\\\\Local Sites\\\\nysportscene\\\\app\\\\public\\\\wp-content\\\\themes\\\\nysportsscene-child\\\\inc\\\\livestream.php\")",
+      "Bash(copy /Y \"G:\\\\Sportscene\\\\nysportsscene-child\\\\inc\\\\livestream.php\" \"C:\\\\Users\\\\morri\\\\Local Sites\\\\nysportscene\\\\app\\\\public\\\\wp-content\\\\themes\\\\nysportsscene-child\\\\inc\\\\livestream.php\")",
+      "WebFetch(domain:www.youtube.com)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: NYSportsScene WordPress child theme\n\nFeatures:\n- Custom post types: nys_recruit, nys_stream_event\n- Taxonomies: regions, sports, graduating classes, conferences\n- AWS IVS/HLS livestreaming integration\n- YouTube Shorts grid and carousel shortcodes\n- Recruiting profiles with full meta data\n- Responsive dark gradient design\n- Homepage, Sports Hub, Live, Shorts page templates\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "mcp__github__create_repository",
+      "Bash(gh auth:*)",
+      "Bash(wp eval-file:*)",
+      "Bash(dir:*)",
+      "Bash(where:*)",
+      "Bash(find:*)",
+      "Bash(git remote add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
