@@ -1,0 +1,53 @@
+# Environment
+.env
+.env.local
+.env*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+backend/*.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.next/
+
+# Claude worktrees / local session data
+.claude/worktrees/
+.claude/settings.local.json
+
+# Docker
+postgres_data/
+
+# Editor
+.DS_Store
+*.swp
+Thumbs.db
+
+# Temp / scratch files (repo root only — use / prefix so subdirs aren't affected)
+/*.html
+/*.txt
+/*.json
+/*.log
+/cookies*.txt
+/headers*.txt
+/admin_*.txt
+/nonce_*.txt
+
+# Zip archives (use GitHub releases instead)
+*.zip
+
+# Sensitive / scratch files
+break-glass-users.sql
+nul
+api_test
+check-yt.php
+xmlrpc_result.xml
+
+# WordPress child theme build artifacts
+nysportsscene-child/node_modules/
